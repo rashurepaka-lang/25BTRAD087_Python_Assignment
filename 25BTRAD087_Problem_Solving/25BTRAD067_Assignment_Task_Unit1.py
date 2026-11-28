@@ -1,7 +1,7 @@
 # ============================================================
 # ASSIGNMENT TASK UNIT 1
-# USN        : 25BTRAD067
-# NAME       : MONIKA
+# USN        : 25BTRAD087
+# NAME       : Rashmika
 # COLLEGE    : JAIN (Deemed-to-be University)
 # DEPARTMENT : B.Tech CSE - Artificial Intelligence and Data Engineering
 # ============================================================
@@ -12,7 +12,7 @@
 # Print Name, Department, and College on separate lines
 # ============================================================
 
-print("MONIKA")
+print("Rashmika")
 print("B.Tech CSE - Artificial Intelligence and Data Engineering")
 print("JAIN (Deemed-to-be University)")
 
@@ -106,7 +106,7 @@ print("I study at JAIN (Deemed-to-be University).")
 # Create a variable called name, store the name and print it
 # ============================================================
 
-name = "MONIKA"
+name = "Rashmika"
 print(name)
 
 
